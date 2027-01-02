@@ -1,0 +1,151 @@
+{
+  "version": "1.0.0",
+  "name": "golden_v1",
+  "description": "Deterministic e-commerce policy corpus for Phase 8 RAG evaluation and CI regression checks.",
+  "chunks": [
+    {
+      "chunk_id": "returns-policy::c1",
+      "document_id": "returns-policy",
+      "document_title": "Returns and Refunds Policy",
+      "category": "returns",
+      "section": "Return Window",
+      "page_number": 1,
+      "text": "Customers may return most unused items in original packaging within 30 days of delivery for a full refund. Final-sale, personalized, and perishable items are non-returnable unless defective or damaged on arrival."
+    },
+    {
+      "chunk_id": "returns-policy::c2",
+      "document_id": "returns-policy",
+      "document_title": "Returns and Refunds Policy",
+      "category": "returns",
+      "section": "Refund Processing Timeline",
+      "page_number": 2,
+      "text": "Once a returned item is received and inspected at our warehouse, refunds are issued to the original payment method within 5 to 7 business days. Banks may take an additional 2 to 5 business days to post the credit."
+    },
+    {
+      "chunk_id": "returns-policy::c3",
+      "document_id": "returns-policy",
+      "document_title": "Returns and Refunds Policy",
+      "category": "returns",
+      "section": "Return Shipping Fees",
+      "page_number": 2,
+      "text": "Return shipping is free for defective, damaged, or incorrect items. For standard change-of-mind returns, a flat $6.99 prepaid return label fee is deducted from the refund amount."
+    },
+    {
+      "chunk_id": "returns-policy::c4",
+      "document_id": "returns-policy",
+      "document_title": "Returns and Refunds Policy",
+      "category": "returns",
+      "section": "Holiday Extended Returns",
+      "page_number": 3,
+      "text": "Orders placed between November 15 and December 24 qualify for our extended holiday return window and may be returned until January 31 of the following year."
+    },
+    {
+      "chunk_id": "shipping-policy::c1",
+      "document_id": "shipping-policy",
+      "document_title": "Shipping and Delivery Policy",
+      "category": "shipping",
+      "section": "Standard and Express Shipping",
+      "page_number": 1,
+      "text": "Standard shipping takes 5 to 7 business days and is free on orders over $50. Express shipping takes 2 business days for $12.99. Overnight shipping delivers the next business day for $24.99 when ordered before 2:00 PM EST."
+    },
+    {
+      "chunk_id": "shipping-policy::c2",
+      "document_id": "shipping-policy",
+      "document_title": "Shipping and Delivery Policy",
+      "category": "shipping",
+      "section": "International Shipping",
+      "page_number": 2,
+      "text": "We ship internationally to over 40 countries via DHL Express. International delivery typically takes 7 to 14 business days. Import duties, VAT, and customs fees are calculated at checkout or billed by the destination carrier."
+    },
+    {
+      "chunk_id": "shipping-policy::c3",
+      "document_id": "shipping-policy",
+      "document_title": "Shipping and Delivery Policy",
+      "category": "shipping",
+      "section": "Lost or Missing Packages",
+      "page_number": 3,
+      "text": "If a tracking status shows delivered but you cannot locate the package, wait 24 hours and check with neighbors or building reception. If it is still missing, contact support within 7 days of the marked delivery date so we can file a carrier claim and send a replacement."
+    },
+    {
+      "chunk_id": "orders-policy::c1",
+      "document_id": "orders-policy",
+      "document_title": "Order Management Policy",
+      "category": "orders",
+      "section": "Order Cancellation",
+      "page_number": 1,
+      "text": "Orders can be cancelled free of charge within 1 hour of placement or before the warehouse begins packing. After an order has shipped, it cannot be cancelled and must follow the standard return process."
+    },
+    {
+      "chunk_id": "orders-policy::c2",
+      "document_id": "orders-policy",
+      "document_title": "Order Management Policy",
+      "category": "orders",
+      "section": "Address Changes",
+      "page_number": 1,
+      "text": "Shipping addresses can only be updated before a shipping label is printed. Once the carrier scans the package, customers must contact the carrier directly to request a delivery intercept."
+    },
+    {
+      "chunk_id": "orders-policy::c3",
+      "document_id": "orders-policy",
+      "document_title": "Order Management Policy",
+      "category": "orders",
+      "section": "Damaged Items on Arrival",
+      "page_number": 2,
+      "text": "If your item arrives damaged, report it within 48 hours of delivery with clear photos of the product and outer packaging. We will ship a free replacement or issue a full refund with no return fee."
+    },
+    {
+      "chunk_id": "warranty-policy::c1",
+      "document_id": "warranty-policy",
+      "document_title": "Product Warranty Policy",
+      "category": "warranty",
+      "section": "Standard Manufacturer Warranty",
+      "page_number": 1,
+      "text": "All electronics include a 12-month limited manufacturer warranty covering defects in materials and workmanship under normal use. Accidental drops, liquid damage, and unauthorized repairs are excluded."
+    },
+    {
+      "chunk_id": "warranty-policy::c2",
+      "document_id": "warranty-policy",
+      "document_title": "Product Warranty Policy",
+      "category": "warranty",
+      "section": "Extended Protection Plan",
+      "page_number": 2,
+      "text": "Customers may purchase a 2-year extended protection plan within 14 days of delivery. The extended plan covers accidental damage, power surges, and mechanical failure with a $25 deductible per claim."
+    },
+    {
+      "chunk_id": "payments-policy::c1",
+      "document_id": "payments-policy",
+      "document_title": "Payments and Promotions Policy",
+      "category": "payments",
+      "section": "Accepted Payment Methods",
+      "page_number": 1,
+      "text": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, and store gift cards. Split payments are only supported when combining a store gift card with one credit or debit card."
+    },
+    {
+      "chunk_id": "payments-policy::c2",
+      "document_id": "payments-policy",
+      "document_title": "Payments and Promotions Policy",
+      "category": "payments",
+      "section": "Promo Codes and Stacking",
+      "page_number": 2,
+      "text": "Only one promotional code may be applied per order. Promo codes cannot be combined with flash-sale discounts, redeemed for cash, or applied retroactively to orders placed before the promotion began."
+    },
+    {
+      "chunk_id": "privacy-policy::c1",
+      "document_id": "privacy-policy",
+      "document_title": "Account and Privacy Policy",
+      "category": "privacy",
+      "section": "Data Deletion Requests",
+      "page_number": 1,
+      "text": "Customers may request permanent deletion of their account and personal data from Account Settings or by contacting privacy support. Deletion requests are completed within 30 calendar days, except for transaction records required for tax compliance."
+    },
+    {
+      "chunk_id": "privacy-policy::c2",
+      "document_id": "privacy-policy",
+      "document_title": "Account and Privacy Policy",
+      "category": "privacy",
+      "section": "Two-Factor Authentication",
+      "page_number": 2,
+      "text": "Two-factor authentication (2FA) can be enabled using an authenticator app or SMS verification code under Security Settings. Recovery codes are generated once at setup and should be stored offline."
+    }
+  ]
+}

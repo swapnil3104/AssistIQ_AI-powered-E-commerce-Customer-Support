@@ -1,0 +1,152 @@
+{
+  "version": "1.0.0",
+  "name": "golden_v1",
+  "description": "Versioned golden question dataset covering returns, shipping, orders, warranty, payments, privacy, and unanswerable support queries.",
+  "corpus_name": "corpus_v1.json",
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How many days do I have to return an unused item for a full refund?",
+      "category": "returns",
+      "expected_document_ids": ["returns-policy"],
+      "expected_chunk_ids": ["returns-policy::c1"],
+      "reference_answer": "You can return most unused items in original packaging within 30 days of delivery for a full refund. Final-sale, personalized, and perishable items are non-returnable unless defective or damaged on arrival.",
+      "should_abstain": false
+    },
+    {
+      "id": "q02",
+      "question": "Are personalized items eligible for return?",
+      "category": "returns",
+      "expected_document_ids": ["returns-policy"],
+      "expected_chunk_ids": ["returns-policy::c1"],
+      "reference_answer": "Personalized items are non-returnable unless they arrive defective or damaged.",
+      "should_abstain": false
+    },
+    {
+      "id": "q03",
+      "question": "How long does it take for my refund to show up after my return is inspected?",
+      "category": "returns",
+      "expected_document_ids": ["returns-policy"],
+      "expected_chunk_ids": ["returns-policy::c2"],
+      "reference_answer": "Refunds are issued to the original payment method within 5 to 7 business days after inspection. Your bank may take an additional 2 to 5 business days to post the credit.",
+      "should_abstain": false
+    },
+    {
+      "id": "q04",
+      "question": "Is there a fee for returning an item because I changed my mind?",
+      "category": "returns",
+      "expected_document_ids": ["returns-policy"],
+      "expected_chunk_ids": ["returns-policy::c3"],
+      "reference_answer": "Yes, for change-of-mind returns a flat $6.99 prepaid return label fee is deducted from the refund. Return shipping is free for defective, damaged, or incorrect items.",
+      "should_abstain": false
+    },
+    {
+      "id": "q05",
+      "question": "When is the extended holiday return deadline for December orders?",
+      "category": "returns",
+      "expected_document_ids": ["returns-policy"],
+      "expected_chunk_ids": ["returns-policy::c4"],
+      "reference_answer": "Orders placed between November 15 and December 24 may be returned until January 31 of the following year.",
+      "should_abstain": false
+    },
+    {
+      "id": "q06",
+      "question": "How much is overnight shipping and what is the order cutoff time?",
+      "category": "shipping",
+      "expected_document_ids": ["shipping-policy"],
+      "expected_chunk_ids": ["shipping-policy::c1"],
+      "reference_answer": "Overnight shipping costs $24.99 for next-business-day delivery when ordered before 2:00 PM EST.",
+      "should_abstain": false
+    },
+    {
+      "id": "q07",
+      "question": "Do you offer free standard shipping on orders over $50?",
+      "category": "shipping",
+      "expected_document_ids": ["shipping-policy"],
+      "expected_chunk_ids": ["shipping-policy::c1"],
+      "reference_answer": "Yes, standard shipping takes 5 to 7 business days and is free on orders over $50.",
+      "should_abstain": false
+    },
+    {
+      "id": "q08",
+      "question": "How are customs duties and VAT handled on international shipments?",
+      "category": "shipping",
+      "expected_document_ids": ["shipping-policy"],
+      "expected_chunk_ids": ["shipping-policy::c2"],
+      "reference_answer": "We ship internationally via DHL Express (7 to 14 business days). Import duties, VAT, and customs fees are calculated at checkout or billed by the destination carrier.",
+      "should_abstain": false
+    },
+    {
+      "id": "q09",
+      "question": "My package says delivered but I cannot find it. What should I do?",
+      "category": "shipping",
+      "expected_document_ids": ["shipping-policy"],
+      "expected_chunk_ids": ["shipping-policy::c3"],
+      "reference_answer": "Wait 24 hours and check with neighbors or building reception. If it is still missing, contact support within 7 days of the marked delivery date to file a carrier claim and arrange a replacement.",
+      "should_abstain": false
+    },
+    {
+      "id": "q10",
+      "question": "Can I cancel my order after it has already shipped?",
+      "category": "orders",
+      "expected_document_ids": ["orders-policy"],
+      "expected_chunk_ids": ["orders-policy::c1"],
+      "reference_answer": "No. Orders can only be cancelled within 1 hour of placement or before packing begins. Once shipped, you must follow the standard return process.",
+      "should_abstain": false
+    },
+    {
+      "id": "q11",
+      "question": "How soon do I need to report an item that arrived damaged?",
+      "category": "orders",
+      "expected_document_ids": ["orders-policy"],
+      "expected_chunk_ids": ["orders-policy::c3"],
+      "reference_answer": "Report damaged items within 48 hours of delivery with clear photos of the product and outer packaging for a free replacement or full refund with no return fee.",
+      "should_abstain": false
+    },
+    {
+      "id": "q12",
+      "question": "Does the 12-month warranty cover liquid damage or accidental drops?",
+      "category": "warranty",
+      "expected_document_ids": ["warranty-policy"],
+      "expected_chunk_ids": ["warranty-policy::c1"],
+      "reference_answer": "No, the 12-month limited manufacturer warranty covers defects in materials and workmanship under normal use. Accidental drops, liquid damage, and unauthorized repairs are excluded.",
+      "should_abstain": false
+    },
+    {
+      "id": "q13",
+      "question": "What is the deductible on the 2-year extended protection plan?",
+      "category": "warranty",
+      "expected_document_ids": ["warranty-policy"],
+      "expected_chunk_ids": ["warranty-policy::c2"],
+      "reference_answer": "The 2-year extended protection plan has a $25 deductible per claim and covers accidental damage, power surges, and mechanical failure.",
+      "should_abstain": false
+    },
+    {
+      "id": "q14",
+      "question": "Can I combine two promo codes on the same order?",
+      "category": "payments",
+      "expected_document_ids": ["payments-policy"],
+      "expected_chunk_ids": ["payments-policy::c2"],
+      "reference_answer": "No, only one promotional code may be applied per order, and promo codes cannot be combined with flash-sale discounts or applied retroactively.",
+      "should_abstain": false
+    },
+    {
+      "id": "q15",
+      "question": "How long does account and personal data deletion take?",
+      "category": "privacy",
+      "expected_document_ids": ["privacy-policy"],
+      "expected_chunk_ids": ["privacy-policy::c1"],
+      "reference_answer": "Account and personal data deletion requests are completed within 30 calendar days, except for transaction records required for tax compliance.",
+      "should_abstain": false
+    },
+    {
+      "id": "q16",
+      "question": "What is the price of your flagship espresso machine next quarter?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "expected_chunk_ids": [],
+      "reference_answer": "I do not have information about future product pricing in the available policy documents.",
+      "should_abstain": true
+    }
+  ]
+}

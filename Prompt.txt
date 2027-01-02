@@ -1,0 +1,583 @@
+# Project: AssistIQ – AI-powered E-commerce Customer Support
+## Task: Build a Complete Blinkit-Style Customer Support Experience
+
+Act as a Senior Full-Stack Developer, AI Engineer, and UI/UX Architect.
+
+Your task is to transform the existing AssistIQ application into a fully functional e-commerce customer support platform that behaves like a real quick-commerce customer support chatbot.
+
+Use Blinkit as the primary reference for the customer experience, interaction patterns, support workflows, and conversation design.
+
+IMPORTANT:
+
+- The application name must remain AssistIQ.
+- The platform must remain an AI-powered e-commerce customer support solution.
+- Blinkit is the reference for how the customer support experience should work.
+- All features must align with AssistIQ's Advanced RAG architecture.
+- Use realistic dummy Blinkit customer, product, and order data.
+- Do not integrate actual Blinkit APIs or claim affiliation with Blinkit.
+
+---
+
+# 1. Understand the Existing AssistIQ Project
+
+Before implementation, inspect the complete existing project.
+
+Understand:
+
+- Frontend architecture.
+- Backend architecture.
+- Authentication.
+- Customer management.
+- Order-related data models, if present.
+- Chat APIs.
+- Advanced RAG pipeline.
+- Vector database.
+- Document ingestion.
+- Conversation memory.
+- Ticket management.
+- Human-agent escalation.
+- Admin dashboard.
+
+Reuse existing implementations.
+
+Do not replace working backend functionality with frontend-only mockups.
+
+Create an implementation plan before making significant changes.
+
+# 2. Complete Customer Experience
+
+The application should simulate a real customer using an e-commerce application and contacting customer support.
+
+Create a complete customer journey:
+
+Customer Login
+→ Customer Dashboard
+→ My Orders
+→ Select an Order
+→ Need Help?
+→ Select an Issue
+→ AI Customer Support
+→ Issue Resolution
+→ Ticket Creation (when required)
+→ Human-Agent Escalation (when required)
+
+The customer should be able to interact naturally with the chatbot instead of navigating through a complicated support form.
+
+# 3. Customer Dashboard
+
+Create a customer-facing dashboard.
+
+Display:
+
+- Customer name.
+- Profile information.
+- Recent orders.
+- Active orders.
+- Previous orders.
+- Refund requests.
+- Support tickets.
+- Help and support entry point.
+
+Use realistic dummy data.
+
+### Dummy customer
+
+Name: Rahul Sharma
+
+Customer ID: BLK-CUST-10245
+
+Location: Pune, Maharashtra
+
+Email: rahul.sharma@example.com
+
+Phone: +91 98765 43210
+
+Create multiple dummy customers to demonstrate the application.
+
+# 4. My Orders Experience
+
+Create a realistic order history interface.
+
+Every order should contain:
+
+- Order ID.
+- Order date.
+- Product images.
+- Product names.
+- Quantity.
+- Price.
+- Total amount.
+- Payment method.
+- Order status.
+- Delivery information.
+
+Use different order statuses:
+
+- Order Placed.
+- Preparing.
+- Out for Delivery.
+- Delivered.
+- Cancelled.
+- Refund Processing.
+
+Each order should have a **Need Help?** action.
+
+When clicked, open customer support with the selected order automatically attached to the conversation context.
+
+The customer should not need to enter the order ID manually.
+
+# 5. Blinkit-Style Customer Support Chatbot
+
+This is the primary feature.
+
+Build a conversational customer support interface that behaves like a real quick-commerce support chatbot.
+
+Do not make it look like a generic ChatGPT clone.
+
+### Chat experience
+
+- Customer support welcome message.
+- Order-aware conversations.
+- Interactive quick replies.
+- Contextual support options.
+- Product selection.
+- Order selection.
+- Refund information.
+- Ticket updates.
+- Human-agent escalation.
+- Previous conversation history.
+
+### Welcome message
+
+"Hi Rahul! Welcome to customer support.
+
+How can we help you today?"
+
+Display relevant support categories based on the customer's order history and current order status.
+
+# 6. Customer Support Workflows
+
+Implement the following complete support scenarios.
+
+## A. Order-related issues
+
+When a customer selects an order and clicks Need Help, show relevant options:
+
+- My order is delayed.
+- My order has not arrived.
+- I received an incomplete order.
+- I received the wrong item.
+- I want to cancel my order.
+- I have an issue with delivery.
+
+The available options should depend on the selected order status.
+
+For example, do not show cancellation as an available action for an already delivered order.
+
+## B. Missing Items
+
+Conversation:
+
+Customer: I received my order, but some items are missing.
+
+Bot: Sorry about that! Let's help you resolve this.
+
+Bot: Please select the missing item from your order.
+
+Display the actual products from the selected dummy order.
+
+Customer selects Amul Milk 1L.
+
+Bot: Thanks for letting us know. What would you like us to help you with?
+
+Options:
+- Request a refund.
+- Report another missing item.
+- Talk to support.
+
+Collect the required information and create a support ticket when appropriate.
+
+## C. Wrong Item Delivered
+
+Conversation:
+
+Customer: I received the wrong product.
+
+Bot: Sorry for the inconvenience. Please select the item you received incorrectly.
+
+Display purchased products.
+
+Collect:
+- Incorrect item.
+- Expected item.
+- Description.
+
+Create an issue record and support ticket.
+
+## D. Order Cancellation
+
+Conversation:
+
+Customer: I want to cancel my order.
+
+Bot: Let me check whether your order is eligible for cancellation.
+
+Check the simulated order status.
+
+If cancellation is allowed:
+- Show cancellation confirmation.
+- Ask for confirmation.
+- Update order status.
+- Display refund information if payment was already collected.
+
+If cancellation is unavailable:
+- Explain why.
+- Show relevant support alternatives.
+
+Never cancel an order without explicit customer confirmation.
+
+## E. Refund & Payment
+
+Support:
+
+- Refund not received.
+- Payment deducted but order not placed.
+- Duplicate payment.
+- Refund processing.
+- Payment failure.
+
+Display realistic refund details:
+
+- Refund ID.
+- Order ID.
+- Amount.
+- Payment method.
+- Refund status.
+- Estimated processing period.
+
+Keep all refund actions simulated unless a real backend implementation exists.
+
+## F. Delivery Issues
+
+Support:
+
+- Order delayed.
+- Delivery partner unable to contact customer.
+- Incorrect delivery status.
+- Order marked delivered but not received.
+
+Use order-specific simulated delivery information.
+
+## G. Product Quality
+
+Support:
+
+- Expired product.
+- Damaged product.
+- Poor product quality.
+- Incorrect quantity.
+
+Allow optional image upload if the existing backend supports attachments.
+
+Collect issue details and create a support ticket.
+
+# 7. Intelligent Conversation Behaviour
+
+The chatbot must behave like a real customer support assistant.
+
+It should not respond with the same generic answer to every query.
+
+Requirements:
+
+- Understand natural-language customer questions.
+- Identify customer intent.
+- Understand order references.
+- Maintain selected order context.
+- Remember previously selected products.
+- Understand follow-up questions.
+- Ask only for missing information.
+- Provide relevant next actions.
+- Avoid unnecessary repetitive questions.
+
+Example:
+
+Customer: I have an issue with my latest order.
+
+Bot: I can help you with that. Is this the order placed today?
+
+Customer: Yes.
+
+Bot: I found your latest order. What seems to be the problem?
+
+Customer: One product is missing.
+
+Bot: Sorry about that. Which item is missing?
+
+Customer: Milk.
+
+Bot: I understand that the milk is missing from your selected order. Would you like to report this issue?
+
+This conversation context must be maintained using AssistIQ's existing conversation memory.
+
+# 8. Advanced RAG – AssistIQ Intelligence Layer
+
+The entire support experience must be powered by AssistIQ's Advanced RAG architecture wherever knowledge retrieval is required.
+
+The chatbot should use the knowledge base for:
+
+- Refund policies.
+- Cancellation policies.
+- Delivery policies.
+- Product complaint policies.
+- Payment-related questions.
+- Customer support guidelines.
+- Escalation policies.
+
+Use the existing retrieval pipeline.
+
+Expected architecture:
+
+Customer Query
+→ Intent Identification
+→ Query Rewriting (if implemented)
+→ Hybrid Retrieval
+→ Dense Vector Search + BM25
+→ RRF Fusion
+→ Cross-Encoder Reranking
+→ Context Assembly
+→ LLM Response Generation
+→ Source Citations
+
+Do not invent or duplicate retrieval functionality.
+
+### Important distinction
+
+Use structured application data for:
+
+- Customer profiles.
+- Order information.
+- Product information.
+- Order status.
+- Refund records.
+- Ticket records.
+
+Use Advanced RAG for:
+
+- Understanding support policies.
+- Answering knowledge-based questions.
+- Explaining refund eligibility.
+- Explaining cancellation rules.
+- Providing accurate support guidance.
+
+The LLM must never invent order statuses, refund confirmations, or ticket creation results.
+
+For transactional operations, use the appropriate backend service and validate the result.
+
+# 9. Source Citations
+
+Display source citations for knowledge-based responses.
+
+Example:
+
+Assistant:
+
+"According to the refund policy, eligible refunds are processed within the applicable processing period after approval."
+
+Sources:
+- Refund Policy.pdf
+- Payment & Returns Guide.pdf
+
+Allow customers to expand source references and view relevant document details.
+
+Preserve the existing citation implementation.
+
+# 10. Human Support & Ticket Management
+
+If the AI cannot resolve the issue, allow escalation.
+
+Escalation scenarios:
+
+- Customer explicitly requests a human.
+- Issue requires manual investigation.
+- AI cannot find sufficient supporting information.
+- Customer remains dissatisfied.
+- Backend escalation rules require an agent.
+
+Create a ticket containing:
+
+- Ticket ID.
+- Customer ID.
+- Conversation ID.
+- Order ID.
+- Issue category.
+- Issue description.
+- Priority.
+- Status.
+- Assigned agent.
+
+Display ticket status in the customer dashboard.
+
+Use existing ticket management and escalation APIs.
+
+Do not display a fake successful escalation when the backend has not confirmed it.
+
+# 11. UI/UX Requirements
+
+Create an interface inspired by Blinkit's simple and accessible customer support experience.
+
+Use:
+
+- Green primary colour.
+- Yellow accent.
+- White backgrounds.
+- Modern typography.
+- Clean cards.
+- Friendly conversational language.
+- Contextual action buttons.
+- Smooth transitions.
+- Clear order and refund status indicators.
+
+### Main navigation
+
+- Home.
+- My Orders.
+- Customer Support.
+- My Tickets.
+- My Account.
+
+### Customer Support Layout
+
+- Main chat area.
+- Conversation history.
+- Selected order information.
+- Contextual support actions.
+
+Keep the interface simple and customer-focused.
+
+Avoid unnecessary technical information in the customer-facing chat.
+
+RAG retrieval diagnostics should remain in an appropriate admin or developer view, not clutter the normal customer experience.
+
+# 12. Admin Dashboard
+
+Maintain AssistIQ's administrative functionality.
+
+Admin should be able to view:
+
+- Customers.
+- Conversations.
+- Support tickets.
+- Escalations.
+- Refund-related complaints.
+- Ticket statuses.
+- AI response metrics.
+- RAG evaluation metrics.
+
+Maintain separation between customer-facing and administrator interfaces.
+
+# 13. Dummy Data & Mock Services
+
+Create realistic dummy data for:
+
+- Customers.
+- Products.
+- Orders.
+- Payments.
+- Refunds.
+- Delivery information.
+- Support tickets.
+- Agents.
+- Conversations.
+
+Keep mock data in a dedicated service/data layer.
+
+Do not hardcode customer data directly inside React components.
+
+Use TypeScript interfaces and structured data.
+
+All simulated operations must be visibly identified as demo operations where appropriate.
+
+# 14. Technical Requirements
+
+Follow the existing AssistIQ stack.
+
+Maintain:
+
+- React + Vite frontend.
+- Existing backend framework.
+- Existing database.
+- Existing vector database.
+- Existing RAG implementation.
+- Existing authentication.
+- Existing API contracts.
+
+Use modern TypeScript and React practices.
+
+Implement reusable components, proper error handling, loading states, and responsive layouts.
+
+Do not introduce unnecessary dependencies.
+
+# 15. Testing
+
+Test all major customer journeys:
+
+1. Customer login.
+2. View orders.
+3. Select an order.
+4. Report a missing item.
+5. Report an incorrect item.
+6. Cancel an eligible order.
+7. Check refund status.
+8. Report a delivery problem.
+9. Create a support ticket.
+10. Escalate to a human agent.
+11. Ask policy-related questions through RAG.
+12. Verify source citations.
+13. Verify conversation memory.
+14. Verify mobile responsiveness.
+
+Ensure the existing AssistIQ features continue to work.
+
+# 16. Development Workflow
+
+Follow these rules strictly:
+
+1. Inspect the project first.
+2. Review Tasks.md.
+3. Identify existing functionality.
+4. Prepare an implementation plan.
+5. Start implementation only after presenting the plan.
+6. Work incrementally.
+7. Mark completed tasks using [x] in Tasks.md.
+8. Run tests after implementation.
+9. Fix issues before marking tasks complete.
+10. Do not skip existing project requirements.
+11. Do not proceed to unrelated phases automatically.
+12. Ask for approval before starting the next major implementation phase.
+
+# FINAL EXPECTATION
+
+Build AssistIQ as a complete AI-powered e-commerce customer support platform whose customer experience and support workflows behave like a real Blinkit customer support chatbot.
+
+The customer should be able to:
+
+- View orders.
+- Select an order.
+- Report an issue.
+- Chat naturally with the AI assistant.
+- Receive relevant support options.
+- Get policy-based answers powered by Advanced RAG.
+- View source citations.
+- Submit complaints.
+- Track support tickets.
+- Request human assistance.
+
+**The result must be a functional customer support application, not just a visual redesign or static chatbot prototype.**
+
+Brand identity: AssistIQ.
+
+Demo commerce business: Blinkit.
+
+Core intelligence: Advanced RAG.
+
+Primary objective: Realistic end-to-end e-commerce customer support.

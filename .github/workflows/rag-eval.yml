@@ -1,0 +1,42 @@
+name: RAG Evaluation Regression Gate
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "backend/app/evaluation/**"
+      - "backend/app/ingestion/**"
+      - "backend/app/services/chat_service.py"
+      - "backend/tests/test_evaluation.py"
+      - ".github/workflows/rag-eval.yml"
+  pull_request:
+    paths:
+      - "backend/app/evaluation/**"
+      - "backend/app/ingestion/**"
+      - "backend/app/services/chat_service.py"
+      - "backend/tests/test_evaluation.py"
+      - ".github/workflows/rag-eval.yml"
+
+jobs:
+  deterministic-rag-eval:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal evaluation dependencies
+        run: python -m pip install --upgrade pip pydantic>=2.7.0
+
+      - name: Run RAG evaluation unit tests
+        run: python -m unittest discover -s tests -p "test_evaluation.py" -v
+
+      - name: Enforce deterministic retrieval regression thresholds
+        run: python -m app.evaluation.cli --dataset golden_v1 --mode advanced --compare --thresholds app/evaluation/thresholds.json

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "description": "Deterministic retrieval regression thresholds enforced in CI for golden_v1.",
+  "thresholds": {
+    "min_hit_rate_at_k": 0.90,
+    "min_mrr": 0.80,
+    "min_context_precision": 0.80,
+    "min_context_recall": 0.90,
+    "min_faithfulness": 0.70,
+    "min_answer_relevancy": 0.65,
+    "max_avg_latency_ms": 500.0
+  }
+}
